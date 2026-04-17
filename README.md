@@ -26,3 +26,9 @@ This project helps with managing clinic operations: doctor, receptionist, patien
 | PDF Export Library | iTextSharp |
 | Excel Export Library | ClosedXML (or Interop) |
 | UI | WinForms with Panels for navigation & content |
+
+
+## 🖼️ Screenshots
+
+### 📊 Dashboard
+<img width="1280" height="633" alt="image" src="https://github.com/user-attachments/assets/7fe70ddb-e165-4b9b-8fe2-a1a238e4b43d" />
